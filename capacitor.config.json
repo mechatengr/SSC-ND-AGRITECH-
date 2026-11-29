@@ -1,0 +1,11 @@
+{
+  "appId": "ng.edu.ndagritech",
+  "appName": "ND Agritech",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
